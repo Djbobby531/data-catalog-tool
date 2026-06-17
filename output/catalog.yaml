@@ -1,0 +1,162 @@
+catalog_entry:
+  column_count: 12
+  columns:
+  - dtype: int64
+    is_nullable: false
+    max: 891
+    mean: 446.0
+    min: 1
+    name: PassengerId
+    null_count: 0
+    null_pct: 0.0
+    std: 257.3538
+    unique_count: 891
+  - dtype: int64
+    is_nullable: false
+    max: 1
+    mean: 0.3838
+    min: 0
+    name: Survived
+    null_count: 0
+    null_pct: 0.0
+    std: 0.4866
+    top_values:
+    - count: 549
+      value: '0'
+    - count: 342
+      value: '1'
+    unique_count: 2
+  - dtype: int64
+    is_nullable: false
+    max: 3
+    mean: 2.3086
+    min: 1
+    name: Pclass
+    null_count: 0
+    null_pct: 0.0
+    std: 0.8361
+    top_values:
+    - count: 491
+      value: '3'
+    - count: 216
+      value: '1'
+    - count: 184
+      value: '2'
+    unique_count: 3
+  - dtype: str
+    is_nullable: false
+    name: Name
+    null_count: 0
+    null_pct: 0.0
+    unique_count: 891
+  - dtype: str
+    is_nullable: false
+    name: Sex
+    null_count: 0
+    null_pct: 0.0
+    top_values:
+    - count: 577
+      value: male
+    - count: 314
+      value: female
+    unique_count: 2
+  - dtype: float64
+    is_nullable: true
+    max: 80.0
+    mean: 29.6991
+    min: 0.42
+    name: Age
+    null_count: 177
+    null_pct: 19.87
+    std: 14.5265
+    unique_count: 88
+  - dtype: int64
+    is_nullable: false
+    max: 8
+    mean: 0.523
+    min: 0
+    name: SibSp
+    null_count: 0
+    null_pct: 0.0
+    std: 1.1027
+    top_values:
+    - count: 608
+      value: '0'
+    - count: 209
+      value: '1'
+    - count: 28
+      value: '2'
+    - count: 18
+      value: '4'
+    - count: 16
+      value: '3'
+    - count: 7
+      value: '8'
+    - count: 5
+      value: '5'
+    unique_count: 7
+  - dtype: int64
+    is_nullable: false
+    max: 6
+    mean: 0.3816
+    min: 0
+    name: Parch
+    null_count: 0
+    null_pct: 0.0
+    std: 0.8061
+    top_values:
+    - count: 678
+      value: '0'
+    - count: 118
+      value: '1'
+    - count: 80
+      value: '2'
+    - count: 5
+      value: '5'
+    - count: 5
+      value: '3'
+    - count: 4
+      value: '4'
+    - count: 1
+      value: '6'
+    unique_count: 7
+  - dtype: str
+    is_nullable: false
+    name: Ticket
+    null_count: 0
+    null_pct: 0.0
+    unique_count: 681
+  - dtype: float64
+    is_nullable: false
+    max: 512.3292
+    mean: 32.2042
+    min: 0.0
+    name: Fare
+    null_count: 0
+    null_pct: 0.0
+    std: 49.6934
+    unique_count: 248
+  - dtype: str
+    is_nullable: true
+    name: Cabin
+    null_count: 687
+    null_pct: 77.1
+    unique_count: 147
+  - dtype: str
+    is_nullable: true
+    name: Embarked
+    null_count: 2
+    null_pct: 0.22
+    top_values:
+    - count: 644
+      value: S
+    - count: 168
+      value: C
+    - count: 77
+      value: Q
+    unique_count: 3
+  extracted_at: '2026-06-17T23:32:47.991983+00:00'
+  name: Titanic Passenger Dataset
+  row_count: 891
+  source: datasciencedojo/datasets (GitHub)
+  source_url: https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv
